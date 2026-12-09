@@ -1,5 +1,6 @@
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { z } from "zod";
 import { INBOX_NAME_MAX, isInboxEmail, toInboxSubmission } from "@/lib/inbox-contract";
 
 // The WitUS Inbox (witus-inbox app/api/ingest/route.ts) refuses the WHOLE submission with a
@@ -45,6 +46,15 @@ vi.mock("next/server", async (importOriginal) => ({
 }));
 
 describe("isInboxEmail: the Inbox's own email rule", () => {
+  it("uses the same email pattern as the Inbox's zod (4.3.6)", () => {
+    // witus-inbox's lockfile pins zod 4.3.6; this is its regexes.email, read 2026-12-09.
+    // If a zod bump here changes the pattern, this fails: compare it with the Inbox's zod
+    // before updating the line, or the app will accept addresses the Inbox refuses.
+    expect(z.regexes.email.source).toBe(
+      String.raw`^(?!\.)(?!.*\.\.)([A-Za-z0-9_'+\-\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\-]*\.)+[A-Za-z]{2,}$`,
+    );
+  });
+
   it.each(LOOSE_BUT_REFUSED)("refuses %s, which the old loose pattern accepted", (addr) => {
     expect(OLD_LOOSE_EMAIL.test(addr)).toBe(true);
     expect(isInboxEmail(addr)).toBe(false);
@@ -73,6 +83,14 @@ describe("toInboxSubmission: the one shaping step before the send", () => {
   it("trims the name and caps it at 255", () => {
     expect(toInboxSubmission("x", { name: "  Sam  ", payload: {} }).submitter_name).toBe("Sam");
     expect(toInboxSubmission("x", { name: "n".repeat(400), payload: {} }).submitter_name).toHaveLength(INBOX_NAME_MAX);
+  });
+
+  it("never cuts a name in the middle of a character", () => {
+    // 128 emoji are 256 UTF-16 units; a plain slice(0, 255) ends on a lone high surrogate,
+    // which is not valid text once it reaches the Inbox's database.
+    const name = toInboxSubmission("x", { name: "\u{1F600}".repeat(128), payload: {} }).submitter_name;
+    expect(name).toBe("\u{1F600}".repeat(127));
+    expect(/[\uD800-\uDBFF]$/.test(name ?? "")).toBe(false);
   });
 
   it("trims a good email and omits one the Inbox would refuse", () => {
