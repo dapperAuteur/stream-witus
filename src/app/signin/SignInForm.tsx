@@ -36,10 +36,13 @@ export function SignInForm({
         body: JSON.stringify({ email: addr }),
       });
       if (!statusRes.ok) {
-        // A 400 here means the address fails the same check the WitUS Inbox applies.
-        const { error: err } = await statusRes.json().catch(() => ({ error: '' }));
+        // Only a 400 means the address fails the same check the WitUS Inbox applies. Any
+        // other status is a server failure (a 500 from the access lookup, say), not the
+        // visitor's typo, so it must not tell them to fix their email.
         setStatus('error');
-        setError(err || 'Enter a valid email address.');
+        setError(
+          statusRes.status === 400 ? 'Enter a valid email address.' : 'Something went wrong. Try again.',
+        );
         return;
       }
       const { allowed } = await statusRes.json();
@@ -60,9 +63,11 @@ export function SignInForm({
           body: JSON.stringify({ email: addr }),
         });
         if (!joinRes.ok) {
-          const { error: err } = await joinRes.json().catch(() => ({ error: '' }));
+          // This form sends only the email, so a 400 from the waitlist is the address check.
           setStatus('error');
-          setError(err || 'Could not join the waitlist. Try again.');
+          setError(
+            joinRes.status === 400 ? 'Enter a valid email address.' : 'Could not join the waitlist. Try again.',
+          );
           return;
         }
         setStatus('waitlisted');
