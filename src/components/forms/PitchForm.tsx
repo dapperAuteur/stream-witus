@@ -45,11 +45,11 @@ export default function PitchForm() {
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <div>
         <label htmlFor="p-name" className={label}>Name</label>
-        <input id="p-name" name="name" required className={input} />
+        <input id="p-name" name="name" required maxLength={255} className={input} />
       </div>
       <div>
         <label htmlFor="p-email" className={label}>Email</label>
-        <input id="p-email" name="email" type="email" required className={input} />
+        <input id="p-email" name="email" type="email" required maxLength={255} className={input} />
       </div>
       <div className="grid grid-cols-2 gap-3">
         <div>

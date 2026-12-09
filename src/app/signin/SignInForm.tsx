@@ -35,6 +35,13 @@ export function SignInForm({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: addr }),
       });
+      if (!statusRes.ok) {
+        // A 400 here means the address fails the same check the WitUS Inbox applies.
+        const { error: err } = await statusRes.json().catch(() => ({ error: '' }));
+        setStatus('error');
+        setError(err || 'Enter a valid email address.');
+        return;
+      }
       const { allowed } = await statusRes.json();
 
       if (allowed) {
@@ -47,11 +54,17 @@ export function SignInForm({
         }
       } else {
         // 2) Not allowed → join the waitlist.
-        await fetch('/api/access/waitlist', {
+        const joinRes = await fetch('/api/access/waitlist', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email: addr }),
         });
+        if (!joinRes.ok) {
+          const { error: err } = await joinRes.json().catch(() => ({ error: '' }));
+          setStatus('error');
+          setError(err || 'Could not join the waitlist. Try again.');
+          return;
+        }
         setStatus('waitlisted');
       }
     } catch {
@@ -87,6 +100,7 @@ export function SignInForm({
           id="email"
           type="email"
           required
+          maxLength={255}
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@example.com"
