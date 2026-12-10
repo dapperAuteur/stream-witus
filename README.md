@@ -126,6 +126,21 @@ CentOS's `season_number` / `episode_number` (stored as the item's season and epi
 `favorite` column. Columns it does not know are ignored. Categories do not carry over (CentOS exports
 no category column).
 
+### Library cards and media apps (admin)
+
+`/dashboard/admin/library-cards` (any admin role reads it; admin and owner set statuses) is the owner's reference for
+getting more public library cards without living in the service area, the programs that let one card borrow elsewhere
+(Indiana's PLAC and its reciprocal borrowing covenant first), and the apps a card unlocks for movies, music, audiobooks
+and ebooks (Hoopla, Kanopy, Libby and its Extras, Freegal, Qello, Craftsy, Mango, the Internet Archive, Access Video on
+Demand). Each entry quotes the fee and the eligibility rule as the institution's own page put it on the date read, and
+links that page; `VERIFIED` means the page was read that day, `REPORTED` means it could not be fetched and the entry
+rests on a secondary account. The data is the committed `src/lib/library-cards-data.json` (`src/lib/library-cards.ts`
+types and groups it; `tests/library-cards.test.ts` pins that every entry is complete, every link is https and nothing in
+it is personal). The page opens by saying how the list was found (a web search for leads, then each institution's own
+page) and that no AI tool is a source. The owner marks each entry Want it, Applied, Have it or Expired; the statuses are
+one JSON value in `app_settings` (`library_card_track`) written through `PUT /api/admin/library-cards` and audit-logged.
+Learn.WitUS's admin nav links here for the owner. Research notes: `plans/research/2026-12-09-library-cards-reciprocity-and-media-apps.md` (gitignored).
+
 ## API surface
 
 Ported from CentenarianOS, rewritten Supabase → Drizzle through `ScopedDb`, auth swapped to Better

@@ -1,0 +1,821 @@
+[
+  {
+    "kind": "reciprocity",
+    "name": "Indiana Public Library Access Card (PLAC)",
+    "jurisdiction": "Indiana (statewide)",
+    "whoQualifies": "\"Any individual who holds a valid Indiana public library card may obtain a PLAC card\" (a purchased non-resident card also qualifies). Issued to an individual, children allowed.",
+    "fee": "As of 2026-12-09: \"2026 Annual PLAC Fee: $70.00\"; \"The fee for 2027 is $70.00\" (ILHB vote of 2026-11-18). Not refundable; no 3- or 6-month rate; replacement card $1.",
+    "howToApply": "Buy at the circulation desk of any Indiana public library (cash, check, or card where accepted). Present the PLAC on the first visit to each library and register there. Valid 12 months.",
+    "unlocks": [
+      "Libby (only where local policy allows, e.g. EVPL, HEPL)",
+      "Kanopy (only where local policy allows, e.g. EVPL)"
+    ],
+    "mediaTypes": [
+      "books",
+      "select non-book physical materials",
+      "e-books/streaming only by local policy"
+    ],
+    "notes": "State FAQ: \"Does the PLAC include access to e-books, databases and other online resources? A: No ... may not be available to PLAC holders.\" ACPL and Greenwood exclude all digital; EVPL allows Libby and Kanopy but not Hoopla; HEPL grants \"electronic resources\". Items return to the lending library.",
+    "sourceUrl": "https://www.in.gov/library/services-for-libraries/ldoresources/placrules/",
+    "sourceTitle": "Indiana State Library: Public Library Access Card (PLAC) rules; PLAC FAQ pamphlet 2027 (PDF)",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "reciprocity",
+    "name": "Indiana Statewide Reciprocal Borrowing Covenant",
+    "jurisdiction": "Indiana (173 signatory library districts, list revised 7/02/2024)",
+    "whoQualifies": "Holders of a current resident card at a signatory library; show the home card in person at another signatory. Indianapolis Public Library is NOT a signatory; Greenwood, Johnson County, Morgan County, Brown County, Lebanon, Hamilton North, Sheridan, Lake County, Tippecanoe County and others are.",
+    "fee": "\"There is no cost to participate in this service unless you incur late or lost item fees.\"",
+    "howToApply": "Walk into a participating library with the home card and photo ID; receive a reciprocal card for that library.",
+    "unlocks": [],
+    "mediaTypes": [
+      "books",
+      "physical materials"
+    ],
+    "notes": "\"Some services, like access to e-books and interlibrary loan, may not be available to reciprocal patrons per local policy.\" Blog post is from 2022; list PDF from July 2024.",
+    "sourceUrl": "https://www.in.gov/library/files/StatewideRBCovenants.pdf",
+    "sourceTitle": "Indiana State Library: Statewide Reciprocal Borrowing Covenant Libraries (PDF) and blog post of 2022-06-23",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "reciprocity",
+    "name": "Indiana Digital Library (shared OverDrive collection)",
+    "jurisdiction": "Indiana (200+ member public libraries, since March 2022)",
+    "whoQualifies": "Cardholders of member libraries (libraries serving under 150,000 may join; IndyPL runs its own OverDrive). Indiana State Library card does not work here.",
+    "fee": "None beyond the member library card.",
+    "howToApply": "Add \"Indiana Digital Library\" in Libby and sign in with a member library card (REPORTED detail from a member-library guide).",
+    "unlocks": [
+      "Libby"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "e-audiobooks",
+      "magazines (formats REPORTED)"
+    ],
+    "notes": "Membership count and launch date verified on the IDL and State Library pages; formats and sign-in flow not stated there.",
+    "sourceUrl": "https://indianadigitallibrary.org/",
+    "sourceTitle": "Indiana Digital Library; Indiana State Library: Indiana Digital Library",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Indianapolis Public Library (IndyPL)",
+    "jurisdiction": "Marion County, Indiana (except Speedway)",
+    "whoQualifies": "Free: Marion County resident (excluding Speedway), Marion County property owner, teacher at a Marion County school, student at a Marion County school or college, Marion County business owner. Non-resident card: \"people living in unserved library districts in Indiana\".",
+    "fee": "Free for the groups above. \"Non-resident Library Card | $65.00 annually\". \"Public Library Access Card (PLAC Card) | $70.00 (set annually by the Indiana State Library)\".",
+    "howToApply": "In person with picture ID showing current address, or online if 18+ with a valid email and no existing card. PLAC sold at any Indiana public library.",
+    "unlocks": [
+      "Libby",
+      "Hoopla",
+      "Kanopy",
+      "Access Video on Demand"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "magazines",
+      "music (Hoopla)",
+      "movies and TV (Hoopla, Kanopy, Access Video on Demand)"
+    ],
+    "notes": "Libby \"up to 20 titles at a time\"; Hoopla \"10 Items each month\"; Kanopy \"30 tickets\" a month, Kanopy Kids unlimited. No Freegal. Whether PLAC or non-resident cards get Hoopla/Kanopy is not stated.",
+    "sourceUrl": "https://www.indypl.org/get-a-library-card",
+    "sourceTitle": "Indianapolis Public Library: Get a Library Card; Fees; Movies & TV; eMaterials",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Allen County Public Library (Fort Wayne)",
+    "jurisdiction": "Allen County, Indiana",
+    "whoQualifies": "Free: county residents; out-of-county property owners (tax receipt, yearly); out-of-county students and K-12 teachers at Allen County schools. Subscription: \"Indiana residents and non-Indiana residents may purchase a subscription card with proof of identification and residence.\"",
+    "fee": "Subscription card $95.00 for one year; PLAC $70.00 for 2026.",
+    "howToApply": "In person with ID and proof of residence.",
+    "unlocks": [],
+    "mediaTypes": [
+      "books",
+      "physical materials"
+    ],
+    "notes": "\"PLAC patrons may not borrow eResources remotely or access downloadable material (Libby App, Kanopy, and Udemy).\" Subscription cards carry the same restriction except \"where our licensing agreement allows\". Three free hours of Main Library parking.",
+    "sourceUrl": "https://www.acpl.lib.in.us/borrowing",
+    "sourceTitle": "Allen County Public Library: Borrowing",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Evansville Vanderburgh Public Library (EVPL)",
+    "jurisdiction": "Vanderburgh County, Indiana",
+    "whoQualifies": "Standard: \"Free to residents and property owners of Vanderburgh County\". Courtesy: out-of-county students, teachers, outreach workers. eAccess: Student, Business (out-of-county employees of county businesses), General (\"people who cannot verify permanent or temporary residency\", renewed monthly). PLAC: any Indiana cardholder.",
+    "fee": "No fee listed for eAccess or Courtesy; PLAC \"The 2026 fee is $70.\"",
+    "howToApply": "Sign up online for a standard card; eAccess tiers through the library; PLAC at the desk.",
+    "unlocks": [
+      "Libby",
+      "Kanopy",
+      "Hoopla (standard card only)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "movies (Kanopy; Hoopla for standard cards)",
+      "music (Hoopla, standard cards only)"
+    ],
+    "notes": "PLAC unlocks physical collections, online learning, Libby and Kanopy; \"Hoopla is not available via PLAC cards due to licensing requirements.\" Courtesy cards exclude Hoopla.",
+    "sourceUrl": "https://www.evpl.org/card",
+    "sourceTitle": "Evansville Vanderburgh Public Library: Applying for Your Library Card",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Hamilton East Public Library (Fishers, Noblesville)",
+    "jurisdiction": "Hamilton County, Indiana",
+    "whoQualifies": "Residents free; non-resident fee-payer cards for White River Township; PLAC holders from outside Hamilton County; free reciprocal cards for Adams, Clay, Jackson and Washington township residents.",
+    "fee": "Non-resident fee: dollar amount not on page, \"obtain the annual fee amount for the current calendar year\" by calling 317-773-1384 or 317-579-0301.",
+    "howToApply": "In person: home library card plus ID; PLAC sold at Service Desks by credit card.",
+    "unlocks": [
+      "Libby",
+      "Hoopla"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "music and movies (Hoopla)"
+    ],
+    "notes": "\"PLAC cardholders have access to print, non-print, and electronic resources.\" Reciprocal borrowers cannot use e-services or ILL. Libby 10 items at a time; Hoopla \"up to 6 titles per calendar month\". Not a statewide-covenant signatory.",
+    "sourceUrl": "https://hamiltoneastpl.org/faqs",
+    "sourceTitle": "Hamilton East Public Library: FAQs",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Indiana State Library",
+    "jurisdiction": "Indiana (state agency, Indianapolis)",
+    "whoQualifies": "\"Any citizen of the State of Indiana is eligible to obtain a State Library card.\"",
+    "fee": "No fee for a new card; replacement $2.00.",
+    "howToApply": "State form 44689 plus picture ID (Indiana license, state ID, or US government ID).",
+    "unlocks": [],
+    "mediaTypes": [
+      "books",
+      "DVDs and CDs (physical)",
+      "INSPIRE databases"
+    ],
+    "notes": "\"The Indiana State Library is not a member of the Indiana Digital Library\" so \"patrons are unable to check out e-books\". Up to 15 items; books 21 days; DVDs one week.",
+    "sourceUrl": "https://www.in.gov/library/catalogs/library-card/",
+    "sourceTitle": "Indiana State Library: Library Card",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Monroe County Public Library (Bloomington)",
+    "jurisdiction": "Monroe County, Indiana",
+    "whoQualifies": "Free for county residents of all ages and for Ivy Tech and IU Bloomington students living in the county. Subscription card for non-residents.",
+    "fee": "\"the annual fee for subscription cards is $82\"; PLAC $70.",
+    "howToApply": "Contact the Library to apply for a subscription card; PLAC at the desk.",
+    "unlocks": [],
+    "mediaTypes": [
+      "books",
+      "physical materials",
+      "eLibrary (card types not specified)"
+    ],
+    "notes": "Subscription card borrows only at MCPL. Digital access by card type not stated.",
+    "sourceUrl": "https://mcpl.info/checkout/library-cards",
+    "sourceTitle": "Monroe County Public Library: Library Cards",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Greenwood Public Library",
+    "jurisdiction": "Greenwood taxing district, Johnson County, Indiana",
+    "whoQualifies": "Residents free; non-residents may buy; reciprocal (free) for Johnson County PL and Edinburgh PL cardholders; students and staff at district schools; PLAC holders.",
+    "fee": "Non-resident: \"an amount equal to what the average person pays in property taxes to GPL each year\", \"re-evaluated annually\" (REPORTED: $70 for 2024). PLAC: statewide fee.",
+    "howToApply": "In person; non-resident card good one year from purchase.",
+    "unlocks": [
+      "GPL digital items (non-resident and student cards)"
+    ],
+    "mediaTypes": [
+      "e-books and digital items (non-resident card)",
+      "physical materials"
+    ],
+    "notes": "Non-resident card includes digital items; reciprocal and PLAC cards exclude GPL digital resources and Evergreen Indiana. Greenwood IS a statewide-covenant signatory (7/11/1995).",
+    "sourceUrl": "https://www.greenwoodlibrary.us/card-types",
+    "sourceTitle": "Greenwood Public Library: Types of Cards",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Plainfield-Guilford Township Public Library",
+    "jurisdiction": "Guilford Township, Hendricks County, Indiana",
+    "whoQualifies": "Guilford Township residents free; \"Residents of a township not served by a library may buy a non-resident card\"; any Evergreen Indiana cardholder may check out.",
+    "fee": "Non-resident and PLAC fees not stated on the FAQ page.",
+    "howToApply": "Main Desk with government photo ID; 317-839-6602.",
+    "unlocks": [
+      "Libby (eIndiana Digital Consortium)",
+      "Hoopla",
+      "Kanopy",
+      "Freegal"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "movies",
+      "music (Hoopla, Freegal)"
+    ],
+    "notes": "Lists Freegal, which IndyPL does not. Which card types get each service is not stated. Evergreen Indiana member.",
+    "sourceUrl": "https://www.plainfieldlibrary.net/faqs/",
+    "sourceTitle": "Plainfield-Guilford Township Public Library: Library FAQs",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Carmel Clay Public Library",
+    "jurisdiction": "Carmel and Clay Township, Hamilton County, Indiana",
+    "whoQualifies": "Not verified; page blocked.",
+    "fee": "REPORTED from a search snippet: \"non-resident fee is $100 per year for individuals in areas not taxed for library service.\"",
+    "howToApply": "Not verified.",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "https://carmelclaylibrary.org/fees returned HTTP 403 to automated fetch; blocked on fetch.",
+    "sourceUrl": "https://carmelclaylibrary.org/fees",
+    "sourceTitle": "Carmel Clay Public Library: Fees",
+    "checkedOn": "2026-12-09",
+    "status": "REPORTED"
+  },
+  {
+    "kind": "library",
+    "name": "Lake County Public Library (Merrillville)",
+    "jurisdiction": "Lake County, Indiana",
+    "whoQualifies": "Not verified; page blocked.",
+    "fee": "Not verified.",
+    "howToApply": "Not verified.",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "https://lcplin.libnet.info/statewide-borrowing returned HTTP 403; blocked on fetch. Lake County PL IS on the statewide covenant list (8/28/2014).",
+    "sourceUrl": "https://lcplin.libnet.info/statewide-borrowing",
+    "sourceTitle": "Lake County Public Library: Statewide Borrowing",
+    "checkedOn": "2026-12-09",
+    "status": "REPORTED"
+  },
+  {
+    "kind": "library",
+    "name": "Boston Public Library eCard",
+    "jurisdiction": "Massachusetts",
+    "whoQualifies": "\"eCards are available to anyone who lives, resides part-time to attend school, owns property, or works in Massachusetts.\" Remote workers outside MA and short-term visitors do not qualify.",
+    "fee": "No fee stated.",
+    "howToApply": "Online eCard registration; expires after 2 years, renew online.",
+    "unlocks": [
+      "Libby",
+      "Palace"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "online resources"
+    ],
+    "notes": "Digital only; cannot borrow physical items. Hoopla, Kanopy, Freegal not named on the page.",
+    "sourceUrl": "https://www.bpl.org/ecard/",
+    "sourceTitle": "Boston Public Library: eCard",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Fairfax County Public Library non-resident card",
+    "jurisdiction": "Fairfax County, Virginia (open to any US address)",
+    "whoQualifies": "Anyone who lives in the United States with a home address outside Fairfax County, the City of Fairfax and reciprocal jurisdictions.",
+    "fee": "\"1 year: $50\", \"2 year: $75\", \"3 year: $100\"; paid before use.",
+    "howToApply": "Online \"Apply for a Card\" form; processed within 7 business days; email with account number and payment instructions.",
+    "unlocks": [
+      "Libby",
+      "WETA+ PBS video",
+      "Just for Kids video"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "e-magazines",
+      "PBS video"
+    ],
+    "notes": "Page lists Libby, WETA+ and databases but does not tie them to card type; Hoopla, Kanopy and Freegal not named.",
+    "sourceUrl": "https://www.fairfaxcounty.gov/library/non-resident-library-card-application",
+    "sourceTitle": "Fairfax County Public Library: Non-Resident Library Card Application",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Los Angeles Public Library",
+    "jurisdiction": "California (free); non-resident fee outside California",
+    "whoQualifies": "\"Library Cards are free to residents of California.\" e-card: Los Angeles City residents only (vendor licensing). Non-resident: anyone outside California.",
+    "fee": "\"there is a non-resident fee of $50.00\".",
+    "howToApply": "\"Non-resident cards are issued and renewed in person only\"; \"Cards are not issued through the mail.\"",
+    "unlocks": [
+      "Kanopy (lapl.kanopy.com exists; REPORTED)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "movies (Kanopy, REPORTED)"
+    ],
+    "notes": "Page names no specific app. Useful only on a visit to Los Angeles.",
+    "sourceUrl": "https://www.lapl.org/about-lapl/borrower-services",
+    "sourceTitle": "Los Angeles Public Library: Borrowing Policies and Information",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Charlotte Mecklenburg Library",
+    "jurisdiction": "Mecklenburg County, North Carolina",
+    "whoQualifies": "Not verified; page blocked.",
+    "fee": "REPORTED from search snippets of the library's pages: $45 per year, $35 for age 62+, free for county property owners and students.",
+    "howToApply": "Not verified.",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "https://www.cmlibrary.org/get-a-card and /library-card-faqs returned HTTP 403; blocked on fetch.",
+    "sourceUrl": "https://www.cmlibrary.org/get-a-card",
+    "sourceTitle": "Charlotte Mecklenburg Library: Get a Library Card",
+    "checkedOn": "2026-12-09",
+    "status": "REPORTED"
+  },
+  {
+    "kind": "library",
+    "name": "Brooklyn Public Library Welcome Card",
+    "jurisdiction": "New York State",
+    "whoQualifies": "Anyone \"residing in New York State\"; cards are free for people who live, work, pay property taxes or attend school in New York State.",
+    "fee": "Free. \"Brooklyn Public Library no longer offers a fee-based out-of-state library card.\"",
+    "howToApply": "Online or at a branch, no ID required for the Welcome Card.",
+    "unlocks": [
+      "OverDrive/Libby"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "databases"
+    ],
+    "notes": "Up to 20 OverDrive items and 10 holds. Out-of-state $50 card ended (REPORTED date July 15, 2022).",
+    "sourceUrl": "https://www.bklynlibrary.org/use-the-library/ecard-faqs",
+    "sourceTitle": "Brooklyn Public Library: Welcome Card FAQ",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Enoch Pratt Free Library out-of-state account",
+    "jurisdiction": "Baltimore, Maryland (open to non-Maryland residents)",
+    "whoQualifies": "Non-Maryland residents.",
+    "fee": "\"A $50 annual fee is required.\"",
+    "howToApply": "Any location, email the Customer Resource Center (address on the page), or (410) 396-5325.",
+    "unlocks": [],
+    "mediaTypes": [
+      "books",
+      "audiobooks",
+      "DVDs (physical only)"
+    ],
+    "notes": "\"Out of state accounts are not eligible to use Pratt's digital library resources or databases that require a Pratt library card.\"",
+    "sourceUrl": "https://www.prattlibrary.org/library-cards/out-of-state-visitors-pc-access-cards",
+    "sourceTitle": "Enoch Pratt Free Library: Out of State, Visitors, & PC Access Cards",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Houston Public Library MY Link card",
+    "jurisdiction": "Texas",
+    "whoQualifies": "\"Any Texas resident can apply for FREE access to eBooks, e-audiobooks, digital magazines, music, and more.\" Card FAQ (updated 2026-01-20): \"Permanent Texas residents may join the library free of charge with proof of residency\"; temporary-resident cards; no out-of-state option listed.",
+    "fee": "Free for Texas residents. Out-of-state renewals ended April 7, 2025; old $40/year, $20/6-month card REPORTED and apparently gone.",
+    "howToApply": "Online form; \"7-digit digital card number by email for immediate digital access\"; visit a branch with photo ID for physical borrowing.",
+    "unlocks": [
+      "(platforms not named on page)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "e-audiobooks",
+      "digital magazines",
+      "music"
+    ],
+    "notes": "\"will no longer be renewing out-of-state resident library cards\"; existing cards \"remain valid until its expiration date.\"",
+    "sourceUrl": "https://houstonlibrary.org/mylink",
+    "sourceTitle": "Houston Public Library: MYLink; Out-of-state library cardholder update; Ask HPL FAQ 358322",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Hawaii State Public Library System non-resident card",
+    "jurisdiction": "Hawaii (open to non-residents in person)",
+    "whoQualifies": "Residents, military and dependents free; anyone else may buy a non-resident card.",
+    "fee": "\"5 year non-resident card\" $25.00; \"3 month non-resident card\" $10.00; renewals the same; replacement $5.00.",
+    "howToApply": "Fill out the online \"Get a Library Card\" form, then \"Bring proper identification to any one branch\"; staff \"will create a library card for you that can be used immediately!\" No mail option described.",
+    "unlocks": [
+      "Libby/OverDrive",
+      "Kanopy",
+      "Mango Languages",
+      "PressReader",
+      "Gale Courses",
+      "LearningExpress"
+    ],
+    "mediaTypes": [
+      "e-books (54,000+)",
+      "audiobooks (14,800+)",
+      "magazines (3,000+)",
+      "newspapers",
+      "movies (Kanopy, 9 tickets a month)"
+    ],
+    "notes": "\"Free streaming access is available with your HSPLS library card\" (Kanopy); \"9 tickets per month\"; Kanopy Kids unlimited. Hoopla and Freegal not offered. Card blocked at $10 in fines.",
+    "sourceUrl": "https://www.librarieshawaii.org/how-do-i/use-the-library/get-a-new-library-card/",
+    "sourceTitle": "Hawaii State Public Library System: Get a New Library Card; Kanopy; Digital Collections",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Richland Library non-resident card",
+    "jurisdiction": "Columbia (Richland County), South Carolina (online form, any US state)",
+    "whoQualifies": "Free: Richland County residents and property owners, county K-12 and daycare teachers, non-resident students at county colleges. \"just $65 a year for anyone else.\"",
+    "fee": "\"$65 a year\"; \"non-refundable and non-transferable\".",
+    "howToApply": "Online form (New or Renewal); a librarian contacts the applicant within 48 hours.",
+    "unlocks": [
+      "(digital collection; apps not named on page)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "e-magazines",
+      "databases",
+      "music (per Ask-a-Librarian: \"download ebooks or audiobooks, magazines, and music\")"
+    ],
+    "notes": "Richland offers Hoopla, Kanopy and Freegal per search snippets (REPORTED); whether non-resident cards get them is not on the page.",
+    "sourceUrl": "https://www.richlandlibrary.com/about/get-library-card/library-card-registration",
+    "sourceTitle": "Richland Library: Library Card Registration for Non-Richland County Residents",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Monroe County Library System non-resident card",
+    "jurisdiction": "Rochester (Monroe County), New York (online, US and international)",
+    "whoQualifies": "Out-of-county people who do not own, rent or lease property in the county. \"Cards issued to individuals only.\"",
+    "fee": "\"Annual fee per card is $25.\"",
+    "howToApply": "Online form; Visa, Mastercard, Discover, or mailed check; \"Allow up to two business days\".",
+    "unlocks": [
+      "Libby/OverDrive (not excluded)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "databases (some not for international patrons)"
+    ],
+    "notes": "\"Hoopla and Kanopy are not available to Out of County Card holders.\" Free restricted cards cannot \"use any digital resources\".",
+    "sourceUrl": "https://libraryweb.org/non-resident-library-card/",
+    "sourceTitle": "Monroe County Library System: Non-Resident Library Card; Out of County Residents",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Orange County Library System fee card (ENDED)",
+    "jurisdiction": "Orlando (Orange County), Florida",
+    "whoQualifies": "No longer available to anyone.",
+    "fee": "\"Starting today, July 31, 2026, OCLS is no longer offering new fee cards.\" Former prices REPORTED: $75 for 3 months, $125 for 1 year.",
+    "howToApply": "Not available.",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "Existing fee cards run to expiration, cannot be renewed, no refunds; reason given: the fee no longer covers costs, \"especially digital materials.\"",
+    "sourceUrl": "https://ocls.org/using-library/frequently-asked-questions",
+    "sourceTitle": "Orange County Library System: Frequently Asked Questions",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Chicago Public Library",
+    "jurisdiction": "Chicago, Illinois",
+    "whoQualifies": "Residents with current ID showing a Chicago address; Temporary Access card while gathering documents.",
+    "fee": "\"Getting a library card is easy, and it's free!\" No non-resident fee on the page.",
+    "howToApply": "In person at any branch. \"CPL will no longer issue eCards\" from May 1, 2025.",
+    "unlocks": [],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "movies and TV",
+      "music (categories linked, apps not named)"
+    ],
+    "notes": "No route for a non-resident on this page.",
+    "sourceUrl": "https://www.chipublib.org/get-a-library-card/",
+    "sourceTitle": "Chicago Public Library: Get a Library Card",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Free Library of Philadelphia",
+    "jurisdiction": "Pennsylvania",
+    "whoQualifies": "Not verified; pages blocked.",
+    "fee": "REPORTED from the library's blog snippets: Pennsylvania residents free; the $50 out-of-state card was discontinued (about 2023).",
+    "howToApply": "Not verified.",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "https://libwww.freelibrary.org/register/card and https://www.freelibrary.org/getcard returned HTTP 403; blocked on fetch.",
+    "sourceUrl": "https://libwww.freelibrary.org/register/card",
+    "sourceTitle": "Free Library of Philadelphia: About Your Card",
+    "checkedOn": "2026-12-09",
+    "status": "REPORTED"
+  },
+  {
+    "kind": "library",
+    "name": "Queens Public Library non-NYS account",
+    "jurisdiction": "Queens, New York (REPORTED open to non-NYS residents)",
+    "whoQualifies": "Not verified; connection reset.",
+    "fee": "REPORTED from search snippets of the library's pages: free for anyone who lives, works, studies or owns property in New York State; \"all non-NYS residents for an annual fee of $50.\"",
+    "howToApply": "Not verified (REPORTED: online with payment).",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "https://www.queenslibrary.org/get-a-card/regular-card-ecard-info and /library-card/apply-online-payment reset the connection four times. If the $50 account is real, it is one of the few remaining digital accounts open to anyone in the US; check by hand.",
+    "sourceUrl": "https://www.queenslibrary.org/get-a-card/regular-card-ecard-info",
+    "sourceTitle": "Queens Public Library: eCard vs Regular Library Card",
+    "checkedOn": "2026-12-09",
+    "status": "REPORTED"
+  },
+  {
+    "kind": "library",
+    "name": "New York Public Library",
+    "jurisdiction": "New York State",
+    "whoQualifies": "Not verified; page empty to fetcher.",
+    "fee": "REPORTED from search snippets: free card, including a digital card, for anyone who lives, works, studies or pays property tax in New York State.",
+    "howToApply": "Not verified.",
+    "unlocks": [],
+    "mediaTypes": [],
+    "notes": "nypl.org/library-card and three related pages returned empty bodies (script-rendered).",
+    "sourceUrl": "https://www.nypl.org/library-card",
+    "sourceTitle": "New York Public Library: Library Card",
+    "checkedOn": "2026-12-09",
+    "status": "REPORTED"
+  },
+  {
+    "kind": "library",
+    "name": "Virginia Beach Public Library non-resident digital fee",
+    "jurisdiction": "Virginia Beach, Virginia (online purchase; no geographic rule stated)",
+    "whoQualifies": "Non-residents of Virginia Beach who want Hoopla, Libby and Kanopy.",
+    "fee": "\"$15 for 3 months\", \"$60 for 12 months\" (effective July 1, 2026 per city notice of 2026-06-25).",
+    "howToApply": "New non-resident cards \"may be purchased online\"; existing non-resident cardholders buy at a branch.",
+    "unlocks": [
+      "Hoopla",
+      "Libby",
+      "Kanopy"
+    ],
+    "mediaTypes": [
+      "movies and TV (Hoopla, Kanopy)",
+      "music (Hoopla)",
+      "e-books",
+      "audiobooks"
+    ],
+    "notes": "\"Non residents will need to pay a non-resident fee to continue using Hoopla, Libby, and Kanopy.\" Physical materials, computers, programs, Magzter and LinkedIn Learning stay free. Only program read today that sells all three apps online.",
+    "sourceUrl": "https://libraries.virginiabeach.gov/books-more/non-resident-cardholders",
+    "sourceTitle": "Virginia Beach Public Library: Non-Virginia Beach Resident Cardholders; City of Virginia Beach: New Fees/Rates Effective July 1",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "library",
+    "name": "Multnomah County Library full-use card",
+    "jurisdiction": "Portland, Oregon (free service area: 4 Oregon and 4 Washington counties)",
+    "whoQualifies": "Free for residents of Clackamas (except Johnson City), Hood River, Multnomah, Washington (OR) and Clark, Klickitat, Skamania, parts of Cowlitz (WA), and people who own property, teach or study in the area. Anyone else may buy.",
+    "fee": "\"You can get a full-use Multnomah County Library card for $285 per year\" (household).",
+    "howToApply": "Pick up in person with photo ID.",
+    "unlocks": [
+      "OverDrive/Libby",
+      "streaming media (unnamed)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "streaming media",
+      "databases"
+    ],
+    "notes": "A staff-manual page found in search said $180 per household; the public card page read today says $285.",
+    "sourceUrl": "https://multcolib.org/library-account-basics/library-card-options",
+    "sourceTitle": "Multnomah County Library: Library Card Options",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Hoopla (Midwest Tape)",
+    "jurisdiction": "US and Canada public libraries",
+    "whoQualifies": "Patrons of a participating library, with card number and PIN.",
+    "fee": "Free to the patron; the library pays per borrow and \"set[s] patron borrows, price limits, and cap spending\".",
+    "howToApply": "Sign up at hoopladigital.com or the app with a participating library card.",
+    "unlocks": [
+      "IndyPL (10 a month)",
+      "Hamilton East PL (6 a month)",
+      "EVPL (standard cards only)",
+      "Virginia Beach PL (paid non-resident)",
+      "Plainfield-Guilford Township PL",
+      "Richland Library (REPORTED)"
+    ],
+    "mediaTypes": [
+      "movies",
+      "TV",
+      "music (albums)",
+      "audiobooks",
+      "e-books",
+      "comics and manga",
+      "BingePass (7-day passes: The Great Courses, Craftsy, Hallmark+, Cineverse Classics, TED, magazines)"
+    ],
+    "notes": "MOVIES yes, MUSIC yes. Instant borrows: \"always available\", \"a set number of borrows each month\". Flex: one copy/one user with holds, \"a set number of Flex borrows available at one time\". Most often withheld from PLAC, courtesy and non-resident cards (EVPL, Monroe County NY).",
+    "sourceUrl": "https://www.hoopladigital.com/about",
+    "sourceTitle": "Hoopla: About; Hoopla for Libraries: About; The Loop: Flex titles; BingePass",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Kanopy (OverDrive)",
+    "jurisdiction": "US public and academic libraries",
+    "whoQualifies": "Patrons of a participating library, with card number and PIN.",
+    "fee": "Free to the patron; library pays per play (\"Pay only for watched titles\"), so patrons get monthly tickets.",
+    "howToApply": "kanopy.com or the app; choose the library and sign in with the card. Also reachable from Libby Extras at some libraries.",
+    "unlocks": [
+      "IndyPL (30 tickets a month)",
+      "EVPL (incl. PLAC)",
+      "Hawaii SPLS (9 tickets)",
+      "Virginia Beach PL (paid non-resident)",
+      "Plainfield-Guilford Township PL",
+      "Los Angeles PL (REPORTED)"
+    ],
+    "mediaTypes": [
+      "movies",
+      "documentaries",
+      "TV series",
+      "Kanopy Kids (no tickets)"
+    ],
+    "notes": "MOVIES yes, MUSIC no. \"close to 30,000 films\"; Criterion Collection and A24 named as partners. \"Each month, you receive a set number of tickets from your library\"; \"tickets reset on the first day of the month\"; \"unused tickets don't roll over\"; \"Kanopy Kids videos never use tickets\". Excluded for PLAC at ACPL; excluded for non-residents at Monroe County NY.",
+    "sourceUrl": "https://help.kanopy.com/en-us/4260.htm",
+    "sourceTitle": "Kanopy Help Center: Using tickets; Kanopy for libraries (lib.kanopy.com)",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Libby (OverDrive) and Libby Extras",
+    "jurisdiction": "US and worldwide public libraries",
+    "whoQualifies": "Anyone with a card at an OverDrive library; several libraries and several cards per library in one app.",
+    "fee": "Free to the patron.",
+    "howToApply": "Find the library in Libby and sign in with the card; Menu > Add Library for another library; \"tap the card by your library's name, then tap Add Card\" for a second card. Some libraries offer instant digital cards in Libby.",
+    "unlocks": [
+      "IndyPL (20 at a time)",
+      "Hamilton East PL (10 at a time)",
+      "EVPL (incl. PLAC)",
+      "Indiana Digital Library (200+ libraries)",
+      "Boston PL eCard",
+      "Brooklyn PL (20 items)",
+      "Fairfax County PL",
+      "Hawaii SPLS",
+      "Monroe County NY non-resident",
+      "Virginia Beach PL (paid non-resident)"
+    ],
+    "mediaTypes": [
+      "e-books",
+      "audiobooks",
+      "magazines",
+      "Extras: streaming concerts (Qello), classical (Stingray Classica), indie films (iNDIEFLIX), courses (Craftsy, Great Courses, ArtistWorks)"
+    ],
+    "notes": "MOVIES only via Extras (iNDIEFLIX, Qello concert films) or Kanopy hand-off; MUSIC via Extras (Qello, Stingray Classica). \"Extras don't count against your borrowing limit in Libby\"; \"Access periods vary by provider\". OverDrive lists 14 Extras.",
+    "sourceUrl": "https://help.libbyapp.com/en-us/6233.htm",
+    "sourceTitle": "Libby Help: What are Extras?; Adding library cards; OverDrive Resource Center: Databases and Streaming Media",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Qello Concerts by Stingray",
+    "jurisdiction": "Libraries that buy it as a Libby Extra",
+    "whoQualifies": "Patrons of a library that offers it under Libby > Extras.",
+    "fee": "Free to the patron; time-limited access pass.",
+    "howToApply": "Libby > Library > Extras > Qello Concerts > Get; borrow access for the provider's set period.",
+    "unlocks": [
+      "(no Indiana page read today names it)"
+    ],
+    "mediaTypes": [
+      "full-length concert films",
+      "music documentaries"
+    ],
+    "notes": "MOVIES: concert films; MUSIC: yes (live performance video). OverDrive: \"the world's largest collection\" of full-length concerts and music documentaries.",
+    "sourceUrl": "https://resources.overdrive.com/library/libby-features/databases-streaming-media/",
+    "sourceTitle": "OverDrive Resource Center: Databases and Streaming Media (Libby Extras)",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Craftsy",
+    "jurisdiction": "Libraries that buy it as a Libby Extra or via Hoopla BingePass",
+    "whoQualifies": "Patrons of a library that offers it.",
+    "fee": "Free to the patron; Libby Extra access pass or a 7-day Hoopla BingePass (one Instant borrow).",
+    "howToApply": "Libby > Extras > Craftsy > Get; or Hoopla > BingePass > Craftsy.",
+    "unlocks": [
+      "Libby Extras libraries",
+      "Hoopla BingePass libraries"
+    ],
+    "mediaTypes": [
+      "video courses: fabric and yarn crafts, baking, drawing"
+    ],
+    "notes": "MOVIES no, MUSIC no. IndyPL's navigation lists \"Craft Tutorials\" (platform not confirmed).",
+    "sourceUrl": "https://resources.overdrive.com/library/libby-features/databases-streaming-media/",
+    "sourceTitle": "OverDrive Resource Center: Databases and Streaming Media; Hoopla: BingePass",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Mango Languages",
+    "jurisdiction": "Subscribing public libraries",
+    "whoQualifies": "\"A library card is all it takes.\"",
+    "fee": "\"Your patrons learn for free.\"",
+    "howToApply": "Sign in through the library's Mango link; web and iOS/Android apps; share with \"up to 5 family members\".",
+    "unlocks": [
+      "Hawaii SPLS",
+      "IndyPL (\"Learn a Language\" in navigation; platform not confirmed)"
+    ],
+    "mediaTypes": [
+      "language courses (70+ languages and dialects)",
+      "English for speakers of 20+ languages"
+    ],
+    "notes": "MOVIES no, MUSIC no.",
+    "sourceUrl": "https://mangolanguages.com/libraries",
+    "sourceTitle": "Mango Languages: Libraries",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Freegal Music (Library Ideas)",
+    "jurisdiction": "Subscribing public libraries",
+    "whoQualifies": "\"limited to patrons of subscribing libraries\"; library card number and, at some libraries, PIN.",
+    "fee": "Free to the patron; the library's contract sets a weekly download count and, if included, a daily streaming allotment.",
+    "howToApply": "freegalmusic.com or the app; find the library by zip, city or name; enter the card number.",
+    "unlocks": [
+      "Plainfield-Guilford Township PL",
+      "Richland Library (REPORTED)"
+    ],
+    "mediaTypes": [
+      "music streaming",
+      "permanent MP3 downloads",
+      "music videos (per a testimonial)"
+    ],
+    "notes": "MUSIC yes, MOVIES no. \"Over 20 million songs\", \"2.6 million albums\", \"over 93,000 music labels, including Sony Music\". Download counter \"resets each week at Monday 12:01 AM (Central Time, USA)\"; \"once music is downloaded from Freegal Music+, it is yours to keep\"; no streaming timer means a \"Download-Only contract\". IndyPL does not offer it.",
+    "sourceUrl": "https://www.libraryideas.com/freegal",
+    "sourceTitle": "Library Ideas: Freegal Music; Help Desk: How does Freegal Music work?; What are the basics of Streaming?",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Internet Archive, Open Library and Live Music Archive",
+    "jurisdiction": "Worldwide, no library card",
+    "whoQualifies": "Anyone; a free archive.org account for book lending; none needed to stream most audio and film.",
+    "fee": "Free. \"No, we are a free library.\"",
+    "howToApply": "Create an archive.org / Open Library account for books; browse archive.org/details/etree for concerts.",
+    "unlocks": [
+      "(independent of any library card)"
+    ],
+    "mediaTypes": [
+      "scanned books (1-hour and 14-day loans, 10 at a time)",
+      "live concert recordings (FLAC, MP3)",
+      "public-domain and archival film",
+      "78 rpm and netlabel audio"
+    ],
+    "notes": "MUSIC yes (Live Music Archive: \"royalty-free, no-cost public downloads\" of \"trade-friendly\" artists; some shows streaming-only). MOVIES yes (public domain and archival film on archive.org; collection pages not read today). Books: \"Loans are for one hour for browsing and/or 14 days if the book is fully borrowable.\"",
+    "sourceUrl": "https://help.archive.org/help/borrowing-from-the-lending-library/",
+    "sourceTitle": "Internet Archive Help: Borrowing from the lending library; Live Music Archive (etree.org); Open Library: Borrowing FAQ",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  },
+  {
+    "kind": "app",
+    "name": "Access Video on Demand (Infobase)",
+    "jurisdiction": "Subscribing public libraries (named on IndyPL's page)",
+    "whoQualifies": "IndyPL cardholders (per IndyPL's movies and TV page).",
+    "fee": "Free to the patron.",
+    "howToApply": "From IndyPL's Movies & TV page with an IndyPL card.",
+    "unlocks": [
+      "IndyPL"
+    ],
+    "mediaTypes": [
+      "documentaries",
+      "independent films",
+      "how-to video (PBS, BBC, HBO)"
+    ],
+    "notes": "MOVIES: documentaries and independent film. MUSIC no. No limit stated.",
+    "sourceUrl": "https://indypl.org/books-movies-music/download-stream/movies-tv",
+    "sourceTitle": "Indianapolis Public Library: Movies & TV: Download & Stream",
+    "checkedOn": "2026-12-09",
+    "status": "VERIFIED"
+  }
+]

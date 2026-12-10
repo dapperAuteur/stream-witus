@@ -48,6 +48,12 @@ export default async function AdminPage() {
         </div>
       )}
 
+      <Link href="/dashboard/admin/library-cards"
+        className="block bg-white border border-gray-200 rounded-2xl p-5 hover:border-fuchsia-300 transition">
+        <h2 className="text-sm font-semibold text-gray-700">Library cards and media apps →</h2>
+        <p className="text-xs text-gray-500 mt-0.5">Cards you can get from a distance, reciprocity programs, and the apps they unlock for movies and music. Track which you hold.</p>
+      </Link>
+
       <InboxPanel />
       <OutboxPanel />
 

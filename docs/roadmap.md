@@ -3,7 +3,7 @@ app: stream-witus
 name: Stream.WitUS
 stage: beta
 url: https://stream.witus.online
-updated: 2026-11-06
+updated: 2026-12-09
 ---
 
 ## Live now
@@ -23,6 +23,7 @@ updated: 2026-11-06
 
 ## In progress
 - Receiving CentenarianOS media lists: hand check of a production export and import (witus task 146)
+- Library cards and media apps: an admin reference (Indiana first) of cards you can get from a distance, reciprocity programs and the apps they unlock for movies and music, with a per-entry status for the owner (branch `feat/library-cards-reference`, task 27): built, merge pending
 
 ## Backlog
 - Per-user public profiles (the shelf is single-owner today)
