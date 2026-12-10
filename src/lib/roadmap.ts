@@ -15,6 +15,10 @@ export const ROADMAP_MD = `# Stream.WitUS roadmap
   unpublish, feature a public club, discussion-post takedown).
 - **Sign in with WitUS** (ecosystem OIDC client).
 - **Admin roadmap route** + role/capability tests.
+- **Library cards and media apps** (admin, \`/dashboard/admin/library-cards\`): public library cards you can get
+  without living there, reciprocity programs (Indiana first), and the apps a card unlocks for movies, music,
+  audiobooks and ebooks, each read on the institution's own page and dated; the owner marks each entry Want it,
+  Applied, Have it or Expired. Linked from Learn.WitUS's admin for the owner.
 - **Canonical iTunes-spec podcast feed** — generated per show at
   \`/feed/podcast/<slug>/rss.xml\` (audio enclosures + channel config in admin). Feed generation done;
   the Apple/Spotify **cutover** is an operator step (task 16).

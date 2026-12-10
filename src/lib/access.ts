@@ -53,6 +53,19 @@ export async function setFlag(key: string, value: boolean): Promise<void> {
     .onConflictDoUpdate({ target: appSettings.key, set: { value: v, updatedAt: new Date() } });
 }
 
+/** A text value from app_settings, or null when the key is not set (the library-card tracking JSON). */
+export async function getSettingText(key: string): Promise<string | null> {
+  const [row] = await db.select().from(appSettings).where(eq(appSettings.key, key)).limit(1);
+  return row?.value ?? null;
+}
+
+export async function setSettingText(key: string, value: string): Promise<void> {
+  await db
+    .insert(appSettings)
+    .values({ key, value })
+    .onConflictDoUpdate({ target: appSettings.key, set: { value, updatedAt: new Date() } });
+}
+
 export const signupsOpen = () => getFlag("signups_open", false);
 export const setSignupsOpen = (open: boolean) => setFlag("signups_open", open);
 
