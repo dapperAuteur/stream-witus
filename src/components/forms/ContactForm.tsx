@@ -37,11 +37,11 @@ export default function ContactForm() {
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <div>
         <label htmlFor="c-name" className={label}>Name</label>
-        <input id="c-name" name="name" required className={input} />
+        <input id="c-name" name="name" required maxLength={255} className={input} />
       </div>
       <div>
         <label htmlFor="c-email" className={label}>Email</label>
-        <input id="c-email" name="email" type="email" required className={input} />
+        <input id="c-email" name="email" type="email" required maxLength={255} className={input} />
       </div>
       <div>
         <label htmlFor="c-role" className={label}>I&apos;m interested in being a…</label>
