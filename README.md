@@ -91,6 +91,7 @@ accepted.
 | `pnpm test:smoke` | Only the `@smoke` tests; set `PLAYWRIGHT_BASE_URL` to run them against a deploy |
 | `pnpm db:generate` | Generate a Drizzle migration from the schema |
 | `pnpm db:migrate` | Apply migrations to Neon (reads `.env.local`) |
+| `pnpm db:migrate:prod` | Apply migrations to the database named in the shell (no `.env` file); production runs on merge, see [docs/07-operations.md](./docs/07-operations.md) |
 | `pnpm seed` | Seed dev data |
 
 ## Using the app (Phase 3)

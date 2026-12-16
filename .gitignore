@@ -15,9 +15,11 @@ PROMPT.md
 
 
 # docs/ holds local working notes, except the shared-format roadmap that witus.online's
-# /admin/roadmap reads from main. Ignore the contents (not the folder) so it can be re-included.
+# /admin/roadmap reads from main, and the operations runbook (post-deploy automation rule: the
+# manual fallback must be tracked). Ignore the contents (not the folder) so they can be re-included.
 /docs/*
 !/docs/roadmap.md
+!/docs/07-operations.md
 /content/
 
 # Playwright output
